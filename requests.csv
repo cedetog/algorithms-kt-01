@@ -1,0 +1,5 @@
+action,query,priority
+autocomplete,b,0
+autocomplete,app,1
+delete,binary,0
+autocomplete,bin,0

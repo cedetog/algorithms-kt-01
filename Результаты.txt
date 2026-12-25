@@ -1,0 +1,7 @@
+autocomplete 'app' -> ['apple', 'application']
+autocomplete 'b' -> ['book', 'bee', 'bat', 'banana', 'ball']
+delete 'binary' -> True
+autocomplete 'bin' -> []
+Проверки пройдены.
+min-heap: 10000 запросов  0.104905 с  95 325 запр./с
+max-heap: 10000 запросов  0.115732 с  86 406 запр./с
